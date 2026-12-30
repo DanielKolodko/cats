@@ -1,4 +1,53 @@
+# Git
 .git
+.github
 .gitignore
-Dockerfile 
+
+# Environment and secrets
 .env
+.env.*
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Python
+**/__pycache__/
+**/*.pyc
+.venv/
+venv/
+cat-gifs/
+
+# Infrastructure
+terraform/
+k8s/
+helmchart/
+monitoring/
+
+# CI/CD
+Jenkinsfile
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Documentation
+README.md
+docs/
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Database dump
+dump.sql
